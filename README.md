@@ -17,7 +17,7 @@ adduser cryptouser
 
 ![до шифрования](screenshots/dz1-before.png)
 
-Миграция домашнего каталог:
+Миграция домашнего каталога:
 
 ```bash
 ecryptfs-migrate-home -u cryptouser
@@ -68,5 +68,5 @@ df -h /mnt/luks-lab
 
 ## Итог
 
-eCryptfs шифрует файлы поверх Ф� (домашний каталог).
+eCryptfs шифрует файлы поверх ФС (домашний каталог).
 LUKS шифрует блок целиком (раздел или файл через loop).
